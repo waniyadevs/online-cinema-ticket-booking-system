@@ -1,0 +1,1929 @@
+{
+  "version": 2,
+  "name": "Online Cinema Ticket Booking System",
+  "organization": "Ziauddin University",
+  "manager": "Waniya Asim",
+  "status": "Draft",
+  "issueDate": "2026-11-28",
+  "start": "2026-11-25",
+  "statusDate": "",
+  "budget": 0,
+  "currency": "Rs.",
+  "currencyCode": "",
+  "hoursPerDay": 8,
+  "workDays": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "holidays": [],
+  "customFields": [],
+  "baseline": null,
+  "nextUid": 65,
+  "tasks": [
+    {
+      "uid": 1,
+      "name": "Online Cinema Ticket Booking System",
+      "level": 1,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 2,
+      "name": "1. Requirements analysis",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 3,
+      "name": "Identify cinema users and project goals",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [
+        {
+          "res": 4,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 11,
+      "name": "Gather customer and admin requirements",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 3,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 4,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 12,
+      "name": "Define seat reservation and payment rules",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 11,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 4,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 13,
+      "name": "Write acceptance criteria for a successful booking",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 12,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 10,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 14,
+      "name": "Prepare the software requirements document",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 13,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 4,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 15,
+      "name": "M1 — Requirements approved",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 14,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 16,
+      "name": "2. System Design",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 17,
+      "name": "Draw the customer and admin use case diagram",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 15,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 4,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 18,
+      "name": "Sketch the movie, seat-selection, and checkout screens",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 17,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 6,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 19,
+      "name": "Identify database entities and their relationships",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 17,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 20,
+      "name": "Design tables for movies, showtimes, seats, and bookings",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 19,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 21,
+      "name": "Draw the booking sequence diagram",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 20,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 22,
+      "name": "Review the screens, database, and booking flow",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 18,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 21,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 5,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 23,
+      "name": "M2 — Design approved",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 22,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 24,
+      "name": "3. Movie and showtime management",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 25,
+      "name": "Create the movie and cinema screen tables",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 23,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 26,
+      "name": "Build admin controls to add and edit movies",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 25,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 27,
+      "name": "Build showtime scheduling with overlap checks",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 26,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 28,
+      "name": "Build the customer movie listing page",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 26,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 9,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 29,
+      "name": "Display available showtimes for each movie",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 27,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 28,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 9,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 30,
+      "name": "M3 — Movie and showtime management complete",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 29,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 31,
+      "name": "4. Customer booking development",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 36,
+      "name": "Create seat records for each showtime",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 30,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 37,
+      "name": "Build the interactive seat map",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 36,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 9,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 38,
+      "name": "Show available, selected, and reserved seats",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 37,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 9,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 39,
+      "name": "Build temporary seat reservation logic",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 36,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 40,
+      "name": "Prevent double booking and save the reservation",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 39,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 41,
+      "name": "Connect the seat map to the reservation service",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 38,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 40,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 9,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 42,
+      "name": "M4 — Seat reservation and booking complete",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 41,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 43,
+      "name": "5. Payment and ticket confirmation",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 44,
+      "name": "Calculate the total price for the selected seats",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 42,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 45,
+      "name": "Display the checkout summary",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 44,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 9,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 46,
+      "name": "Simulate payment success and failure",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 45,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 47,
+      "name": "Confirm paid bookings and release seats after failed payments",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 46,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 48,
+      "name": "Display the ticket with its booking reference",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 47,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 9,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 49,
+      "name": "M5 — Payment and ticket confirmation complete",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 48,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 50,
+      "name": "6. Testing and fixes",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 51,
+      "name": "Prepare test cases and sample cinema data",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 49,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 10,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 52,
+      "name": "Test movie listings and showtime scheduling",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 51,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 10,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 53,
+      "name": "Test successful bookings and failed payments",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 52,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 10,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 54,
+      "name": "Test two customers requesting the same seat",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 53,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 10,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 55,
+      "name": "Fix the defects found during testing",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 54,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 56,
+      "name": "Repeat failed tests and record the results",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 55,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 10,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 57,
+      "name": "M6 — Testing complete",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 56,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 58,
+      "name": "7. Deployment and handover",
+      "level": 2,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 59,
+      "name": "Prepare the demo environment and database",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 57,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 7,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 60,
+      "name": "Deploy the application with sample shows",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 59,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 8,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 61,
+      "name": "Verify a complete booking in the demo environment",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 60,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 10,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 62,
+      "name": "Prepare the customer and admin user guide",
+      "level": 3,
+      "duration": 2,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 57,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 4,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 63,
+      "name": "Demonstrate the system and hand over the guide",
+      "level": 3,
+      "duration": 1,
+      "milestone": false,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 61,
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "uid": 62,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [
+        {
+          "res": 5,
+          "units": 100
+        }
+      ],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    },
+    {
+      "uid": 64,
+      "name": "M7 — System handed over",
+      "level": 3,
+      "duration": 0,
+      "milestone": true,
+      "percent": 0,
+      "notes": "",
+      "preds": [
+        {
+          "uid": 63,
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "assignments": [],
+      "constraint": "ASAP",
+      "constraintDate": "",
+      "deadline": "",
+      "type": "FixedUnits",
+      "effortDriven": true,
+      "fixedCost": 0,
+      "actualStart": "",
+      "actualFinish": "",
+      "splits": [],
+      "levelDelay": 0,
+      "priority": 500,
+      "custom": {},
+      "comments": []
+    }
+  ],
+  "resources": [
+    {
+      "uid": 4,
+      "name": "Ayesha Khan",
+      "initials": "AK",
+      "role": "Analyst",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 5
+    },
+    {
+      "uid": 5,
+      "name": "Sara Ahmed",
+      "initials": "SA",
+      "role": "Project lead",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 800,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": null
+    },
+    {
+      "uid": 6,
+      "name": "Hina Ali",
+      "initials": "HA",
+      "role": "UI designer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 500,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 5
+    },
+    {
+      "uid": 7,
+      "name": "Bilal Shah",
+      "initials": "BS",
+      "role": "Database designer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 600,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 5
+    },
+    {
+      "uid": 8,
+      "name": "Hamza Malik",
+      "initials": "HM",
+      "role": "Backend developer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 700,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 5
+    },
+    {
+      "uid": 9,
+      "name": "Zoya Noor",
+      "initials": "ZN",
+      "role": "Frontend developer",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 600,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 5
+    },
+    {
+      "uid": 10,
+      "name": "Daniyal Raza",
+      "initials": "DR",
+      "role": "QA tester",
+      "type": "Full-time",
+      "kind": "Work",
+      "materialLabel": "",
+      "maxUnits": 100,
+      "rate": 450,
+      "costPerUse": 0,
+      "rates": [],
+      "workDays": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "vacations": [],
+      "reportsTo": 5
+    }
+  ]
+}
