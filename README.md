@@ -6,7 +6,7 @@ This project plans how a cinema team would build and deliver an online ticket bo
 
 ## Project schedule
 
-The revised plan starts on **25 November 2026** and schedules final handover for **18 January 2027**, spanning **39 working days** on a Monday–Friday calendar with eight hours per working day. The final demonstration is planned for 18 January. Finish-to-start dependencies connect the activities, and a zero-duration milestone marks the end of each phase.
+The plan starts on **25 November 2026** and schedules final handover for **18 January 2027**, spanning **39 working days** on a Monday–Friday calendar with eight hours per working day. The final demonstration is planned for 18 January. Finish-to-start dependencies connect the activities, and a zero-duration milestone marks the end of each phase.
 
 | Phase | Planned outcome |
 | --- | --- |
