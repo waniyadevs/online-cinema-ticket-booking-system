@@ -1706,7 +1706,7 @@
       "duration": 1,
       "milestone": false,
       "percent": 0,
-      "notes": "",
+      "notes": "Planning assumption: the project lead holds the one-day demonstration on or after Monday 18 January 2027. The preceding working day is available for handover preparation to slip if needed.",
       "preds": [
         {
           "uid": 61,
@@ -1725,8 +1725,8 @@
           "units": 100
         }
       ],
-      "constraint": "ASAP",
-      "constraintDate": "",
+      "constraint": "SNET",
+      "constraintDate": "2027-01-18",
       "deadline": "",
       "type": "FixedUnits",
       "effortDriven": true,
